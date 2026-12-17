@@ -44,7 +44,7 @@ importers:
         version: 19.0.4(@types/react@19.0.12)
       '@vitejs/plugin-react-swc':
         specifier: ^3.8.1
-        version: 3.8.1(vite@6.4.5)
+        version: 3.8.1(vite@6.4.6)
       eslint:
         specifier: ^9.23.0
         version: 9.23.0(supports-color@7.2.0)
@@ -67,8 +67,8 @@ importers:
         specifier: ^8.28.0
         version: 8.28.0(eslint@9.23.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.8.2)
       vite:
-        specifier: ^6.4.5
-        version: 6.4.5
+        specifier: ^6.4.6
+        version: 6.4.6
 
 packages:
 
@@ -1855,8 +1855,8 @@ packages:
     deprecated: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
     hasBin: true
 
-  vite@6.4.5:
-    resolution: {integrity: sha512-4enwjFfi4IwtEh0w+jPzpLVOFQiPHmmzPxcHXQOyEur47o6u0jE573DmGpjA+7irXoMLYRZD5ZaFUEneS3abPg==}
+  vite@6.4.6:
+    resolution: {integrity: sha512-RtsraAwEG68idOA6iUOoIpOlcSKROnf815aIq9qHTSrDNpLoBrBa12suyfcEd8qn0xwOVQI1Yhm1GbmTjF600A==}
     engines: {node: ^18.0.0 || ^20.0.0 || >=22.0.0}
     hasBin: true
     peerDependencies:
@@ -2989,10 +2989,10 @@ snapshots:
       '@typescript-eslint/types': 8.28.0
       eslint-visitor-keys: 4.2.0
 
-  '@vitejs/plugin-react-swc@3.8.1(vite@6.4.5)':
+  '@vitejs/plugin-react-swc@3.8.1(vite@6.4.6)':
     dependencies:
       '@swc/core': 1.11.13
-      vite: 6.4.5
+      vite: 6.4.6
     transitivePeerDependencies:
       - '@swc/helpers'
 
@@ -4183,7 +4183,7 @@ snapshots:
 
   uuid@9.0.1: {}
 
-  vite@6.4.5:
+  vite@6.4.6:
     dependencies:
       esbuild: 0.25.12
       fdir: 6.5.0(picomatch@4.0.4)
